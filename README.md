@@ -12,8 +12,6 @@
 
 [![Skills](https://skills.syvixor.com/api/icons?perline=10&i=visualstudiocode,cursor,github,gitlab,githubactions,docker,claudeai,codex,leetcode,figma,googlechrome,pycharm,intellijidea,androidstudio,apifox,postman,vercel,nginx)](https://github.com/syvixor/skills-icons)
 
-Also using / 还在用：Antigravity (agy)、Qoder、DeepSeek API
-
 # Contact Me / 联系我
 
 - Email / 邮箱：gallagher@evorive.cloud
